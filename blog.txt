@@ -1,1 +1,7 @@
-1fps -> so we can look for events
+12/22/26
+    1fps -> so we can look for events
+    Extract kill box
+    Map
+
+12/25/26
+    okay instead of saving actual images, we can run multi thread? or a save a fd?
