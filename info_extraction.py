@@ -1,6 +1,9 @@
 import cv2, os
+import numpy as np
 
-def extract_events(file: str):
+kill_box_location = [87, 1405, 371, 494]
+
+def extract_frame(file: str, sample_rate: int):
     #check errors here
     video = cv2.VideoCapture(file)
 
@@ -18,3 +21,12 @@ def extract_events(file: str):
             cv2.imwrite(f"frames/{i//round(fps):05d}.png", frame)
         i += 1
 
+    video.release()
+
+def extract_kill_box(img: np.ndarray):
+
+    y,x,h,w = kill_box_location
+
+    kill_box = img[y:y+h, x:x+w].copy()
+    cv2.imshow("killbox", kill_box)
+    cv2.waitKey(0)
