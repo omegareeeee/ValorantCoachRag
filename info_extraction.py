@@ -1,6 +1,9 @@
 import cv2, os
 import numpy as np
 
+#TODO: make it dynamic (should be able to work for different set ups)
+
+#this is for my own set up
 kill_box_location = [87, 1405, 371, 494]
 
 def extract_frame(file: str, sample_rate: int):
