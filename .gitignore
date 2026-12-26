@@ -221,4 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#media file
 .png
+.mp4
